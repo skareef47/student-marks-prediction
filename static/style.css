@@ -1,0 +1,208 @@
+/* ===== Base body ===== */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    margin: 0;
+}
+
+/* Page wrapper to center card */
+.page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ===== Card ===== */
+.container {
+    background: #f0f4ff;
+    padding: 30px;
+    width: 340px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Card hover */
+.container:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+}
+
+/* Heading */
+h2 {
+    margin-bottom: 20px;
+    color: #4b3f72;
+}
+
+/* ===== Inputs ===== */
+input {
+    width: 92%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input:hover,
+input:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 5px rgba(102,126,234,0.6);
+    outline: none;
+}
+
+/* ===== Button ===== */
+button {
+    background: #667eea;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 96%;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+/* Button hover */
+button:hover {
+    background: #5a67d8;
+    transform: scale(1.05);
+}
+
+/* Result text */
+.result {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #2f855a;
+}
+
+/* Chart image */
+img {
+    margin-top: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.03);
+}
+
+/* ===== Loader ===== */
+.loader {
+    display: none;
+    margin: 20px auto;
+    border: 6px solid #e0e0e0;
+    border-top: 6px solid #667eea;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* ===== Dark Mode ===== */
+body.dark {
+    background: linear-gradient(135deg, #1a202c, #2d3748);
+}
+
+body.dark .container {
+    background: #2d3748;
+    color: #edf2f7;
+}
+
+body.dark input {
+    background: #1a202c;
+    color: white;
+    border: 1px solid #4a5568;
+}
+
+body.dark button {
+    background: #805ad5;
+}
+
+body.dark button:hover {
+    background: #6b46c1;
+}
+
+/* ===== Theme Toggle Button ===== */
+.theme-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: #ffffff;
+    border: none;
+    border-radius: 50%;
+    padding: 10px 12px;
+    cursor: pointer;
+    font-size: 18px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    z-index: 1000;
+    transition: background 0.3s;
+}
+
+body.dark .theme-toggle {
+    background: #1a202c;
+    color: white;
+}
+/* =========================
+   Mobile Responsiveness
+   ========================= */
+
+/* Tablets & small laptops */
+@media (max-width: 768px) {
+    .container {
+        width: 90%;
+        padding: 25px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+}
+
+/* Mobile phones */
+@media (max-width: 480px) {
+    .container {
+        width: 95%;
+        padding: 20px;
+        border-radius: 10px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    input {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    button {
+        width: 100%;
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .theme-toggle {
+        top: 10px;
+        right: 10px;
+        padding: 8px 10px;
+        font-size: 16px;
+    }
+}
+
+
